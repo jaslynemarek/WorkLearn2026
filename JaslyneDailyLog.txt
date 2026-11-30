@@ -215,4 +215,53 @@ I first made an excel file, and will soon write it into a .csv format.
 
 November 25th;
 
-Working on AG05 tree ring measurements. Managed 8 cores in 1 hour.
+Working on AG05 tree ring measurements. Managed to measure 8 cores in 1 hour.
+
+November 27th:
+Pushed .csv file with watering data acquired from daily logs to GitHub. Now working on the request for formatting data into a list for input to the model.
+
+1 hour of work from 8am-9am
+
+Met with Ken from 11:15-12:00pm
+
+Notes from lab meeting Nov 27th:
+- add column for day of experiment (DOE)
+- add hyperlink to graphs 
+- add graphs into one file
+- use pdf() function with print(ggplot) to put multiple graphs into one file
+- par = big function for list of parameters for graphic, can add margins, mfrow -> plotting multiple things in the same page with a specific layout
+- add the inoculation plot into the file to tell them apart
+
+
+Notes for data organizing:
+
+Number of trays
+
+Number of species
+
+Number of soil types
+
+Tray ID -> unique id for each tray (vector of number of tray)
+
+Species ID for each tray (assign numbers to identifying information since Stan does not work with characters well) (length 210, having only three different numbers)
+
+Soil type ID for each tray (
+
+Number of total seeds for each tray (a number from 1-13 for each tray)
+
+Number of unique observations (every combination of day of observation x tray) (censored interval, the number of days X the number of trays, )
+
+Number of observations for each tray (sum of the entire vector should be equal to 8.) (vector, that has the same length of trays, asking for how many observation did we make for that specific tray)
+
+For each tray, starting (or lowest) index at which observations in 7. pertain to the tray specified in 4 (same length as number of trays, this time instead of being a number related to the experiment, this one pertains to a specific data indexing, redundant elements will not be needed because you have an index
+
+- starting indexes companied with the number of obersvations
+- need to know when the starting indexes are for counting the number of germinants/deaths in 10 and 11
+- starting index + the number of observations -1
+
+
+November 29th:
+
+Adding column for day_of_experiment (DOE) for the watering_data file to match other data/graphs. Assuming day 0 is sept 10th.
+
+Added titles to all new visualizations and organized them into 1 pdf per request, with each inoculation condition a page in the pdf. Also updated the comment in git issues to include hyperlinks to the visualizations themselves.
