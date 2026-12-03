@@ -270,3 +270,9 @@ November 30th:
 
 Starting to formulate data for input into stan model. Started 8:15pm, finished at 9:15pm.Worked on items 1-9 for the data formatting list in a R script file called FormattingGermData.R
 
+Tree ring measurements, started 10:45pm, finished 12:45am.
+
+December 2nd:
+Had lab meeting today from 3-4pm. Discussed paper on using RCS for dendrochronology and reconstructing historical temperature variability.
+
+Started working on data formatting 9:00pm, finished at 11:45pm. Specifically was working on the indexing and calculating the amount of new germs and new deaths for each observation. The lengths of all of the vectors in the list seem to be adding up correctly!
